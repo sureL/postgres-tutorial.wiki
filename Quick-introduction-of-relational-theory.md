@@ -18,9 +18,6 @@ insert, update, delete
 Null values
 - View (updateable)
 
-## [Codd's 12 rules](https://en.wikipedia.org/wiki/Codd%27s_12_rules)
-"Codd's Twelve Commandments" lay out the rules software must follow to be a RDBMS.
-
 ## Data Normalization
 ### First Normal Form
 ### Second Normal Form
