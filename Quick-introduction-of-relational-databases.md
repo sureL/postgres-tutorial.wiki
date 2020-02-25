@@ -2,7 +2,7 @@
 From Wikipedia:
 "A relational database is a digital database based on the relational model of data, as proposed by E. F. Codd in 1970."
 
-From [PostgreSQL Documentation](https://www.postgresql.org/docs/12/tutorial-concepts.html)
+From [PostgreSQL Documentation](https://www.postgresql.org/docs/12/tutorial-concepts.html)  
 "PostgreSQL is a relational database management system (RDBMS). That means it is a system for managing data stored in relations. Relation is essentially a mathematical term for table. The notion of storing data in tables is so commonplace today that it might seem inherently obvious...
 
 Each table is a named collection of rows. Each row of a given table has the same set of named columns, and each column is of a specific data type. <-- To do: draw an example table with labels
