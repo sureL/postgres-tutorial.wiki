@@ -1,7 +1,7 @@
 Welcome to the postgres-tutorial wiki!
 
 # Introduction
-* Quick introduction of relational theory
+* Quick introduction of relational databases
 * The SQL programming language
 * PostgreSQL software and community
 
