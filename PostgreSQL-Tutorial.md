@@ -10,6 +10,7 @@ Welcome to the postgres-tutorial wiki!
     * Create a database
     * Create a user
 * [Connect to the tutorial database as your user](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-as-your-user)
+* [Play around with a simple test table](https://github.com/sureL/postgres-tutorial/wiki/Play-around-with-a-simple-test-table)
 * Create the measure and program tables
 * Write data into the measure and program tables
 * Writing queries
