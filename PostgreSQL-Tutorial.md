@@ -1,4 +1,5 @@
-Welcome to the postgres-tutorial wiki!
+# Hands-on PostgreSQL Tutorial
+SCaLE 18x
 
 # Introduction
 * Quick introduction to relational databases
