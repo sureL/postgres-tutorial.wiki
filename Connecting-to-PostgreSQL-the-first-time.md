@@ -16,9 +16,10 @@ Password for user postgres:
 Provide your password. 
 
 You should then see:
->psql (11.1, server 10.0)  
->Type "help" for help.
->
->postgres=#
+```
+psql (11.1, server 10.0)  
+Type "help" for help.
 
+postgres=#
+```
 You are now connected to PostgreSQL using psql as the user postgres.
