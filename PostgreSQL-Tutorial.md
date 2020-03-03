@@ -9,10 +9,12 @@ Welcome to the postgres-tutorial wiki!
 * [Connect to PostgreSQL for the first time](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-the-first-time)
     * Create a database
     * Create a user
-* [Connect to PostgreSQL as your user](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-as-your-user)
-* Creating and modifying tables
-* Writing data into the database
+* [Connect to the tutorial database as your user](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-as-your-user)
+* Create the measure and program tables
+* Write data into the measure and program tables
 * Writing queries
+* Create views
+* Create materialized views
 * Exporting data out of the database
 
 # Advanced Features
