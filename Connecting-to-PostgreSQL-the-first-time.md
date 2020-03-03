@@ -1,7 +1,6 @@
-This tutorial begins expecting participants to have PostgreSQL installed on their local computer. 
-We will use `psql` to interact with the PostgreSQL database cluster. 
+The first step of out tutorial is to connect to PostgreSQL as user postgres. 
 
-First step is to connect to PostgreSQL as user postgres. At your command prompt, input:
+At your command prompt, input:
 ```
 $ sudo su postgres
 Password:
@@ -22,5 +21,23 @@ Type "help" for help.
 
 postgres=#
 ```
-(Your version numbers in the parantheses following psql may be different.) 
+_(Your version numbers in the parentheses following psql may be different.)_  
 You are now connected to PostgreSQL using psql as the user postgres.
+
+Next, create a database for the tutorial. 
+```
+postgres=# create database tutorial;
+CREATE DATABASE
+```
+And create a user for yourself. 
+```
+postgres=# create user xxx password 'yyy';
+CREATE ROLE
+postgres=# ALTER USER xxx with superuser;
+ALTER ROLE
+```
+
+Last, exit the connection as postgresql
+```
+postgres=# \q
+```
