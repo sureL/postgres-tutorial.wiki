@@ -6,6 +6,7 @@ Welcome to the postgres-tutorial wiki!
 * PostgreSQL software and community
 
 # Hands-on Learning
+* [Connect to PostgreSQL as postgres](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-the-first-time)
 * Creating a database
 * Creating and modifying tables
 * Writing data into the database
