@@ -4,26 +4,21 @@ We will use `psql` to interact with the PostgreSQL database cluster.
 First step is to connect to PostgreSQL as user postgres. At your command prompt, input:
 ```
 $ sudo su postgres
+Password:
 ```
-You will be prompted:
-
->Password:
-
 Provide your password. 
 
 At the next prompt:
 ```
 $ psql
+Password for user postgres: 
 ```
-You will be prompted:
-
->Password for user postgres: 
-
 Provide your password. 
 
-You will then see returned:
+You should then see:
 >psql (11.1, server 10.0)  
 >Type "help" for help.
 >
 >postgres=#
 
+You are now connected to PostgreSQL using psql as the user postgres.
