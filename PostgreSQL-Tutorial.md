@@ -1,9 +1,9 @@
 Welcome to the postgres-tutorial wiki!
 
 # Introduction
-* Quick introduction of relational databases
-* The SQL programming language
+* Quick introduction to relational databases
 * PostgreSQL software and community
+* The SQL programming language
 
 # Hands-on Learning
 * [Connect to PostgreSQL for the first time](https://github.com/sureL/postgres-tutorial/wiki/Connecting-to-PostgreSQL-the-first-time)
