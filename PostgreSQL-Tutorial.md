@@ -13,10 +13,10 @@ Welcome to the postgres-tutorial wiki!
 * [Play around with a simple test table](https://github.com/sureL/postgres-tutorial/wiki/Play-around-with-a-simple-test-table)
 * Create the measure and program tables
 * Write data into the measure and program tables
-* Writing queries
+* Write queries
 * Create views
 * Create materialized views
-* Exporting data out of the database
+* Export data from the database
 
 # Advanced Features
 * Triggers
