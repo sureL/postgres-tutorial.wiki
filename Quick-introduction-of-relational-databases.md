@@ -1,8 +1,17 @@
 # Relational Theory
-From Wikipedia:
+Definition from Wikipedia:
 >"A relational database is a digital database based on the relational model of data, as proposed by E. F. Codd in 1970."
 
-Each table is a named collection of rows. Each row of a given table has the same set of named columns, and each column is of a specific data type. 
+## High level concepts
+- Relational databases are created and manipulated using Structured Query Language (SQL). 
+- Relational database software (RDBMS) allow users to create relational databases using SQL. 
+  - Some well know RDBMS are PostgreSQL, MySQL, Oracle, and MS SQL Server. 
+
+## Tables for organizing data
+Relational databases store data in tables. 
+- Each database table is a named collection of rows. 
+- Each row of a given table has the same set of named columns
+- Each column is of a specific data type. 
 
 ## Jargon
 - Table, field/column, record
@@ -10,6 +19,7 @@ Each table is a named collection of rows. Each row of a given table has the same
 - Joins
 - Atomic values
 - Null values
+- Query and result set
 - View
 
 ## Table concept
