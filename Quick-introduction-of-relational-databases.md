@@ -7,7 +7,7 @@ Definition from Wikipedia:
 - Relational database software (RDBMS) allow users to create relational databases using SQL. 
   - Some well know RDBMS are PostgreSQL, MySQL, Oracle, and MS SQL Server. 
 
-## Tables for organizing data
+## Organizing data in tables
 Relational databases store data in tables. 
 - Each database table is a named collection of rows. 
 - Each row of a given table has the same set of named columns
